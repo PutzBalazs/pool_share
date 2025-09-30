@@ -3,7 +3,7 @@ import json
 from datetime import datetime, timedelta
 from utils import read_json_file, write_json_file
 
-api_key = "HMXH8I1DV8E8KV1IZGY8UFNQGQUUAP3BHW"
+api_key = ""
 
 def get_recent_transfers(pool_address, api_key):
     try:
